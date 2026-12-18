@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36531401/README.md)
 # MCPassthrough · GTA V × Minecraft
 
 **Versión actual: 0.6.0**
