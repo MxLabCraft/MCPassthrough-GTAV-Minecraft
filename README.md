@@ -141,6 +141,6 @@ Abre un [Issue](https://github.com/OmarMxcn/MCPassthrough-GTAV-Minecraft/issues)
 
 ## Créditos y licencias
 
-- Basado en **[Universal Modder](https://github.com/rehan-remade/universal-modder)** de rehan-remade, bajo licencia MIT.
+- Basado en el ejemplo **minecraft-gta5-passthrough** de **[Universal Modder](https://github.com/rehan-remade/universal-modder)** de rehan-remade, bajo licencia MIT.
 - Modificaciones de las Fases 1–6 y configurador visual por **OmarMxcn**, bajo licencia MIT (ver `LICENSE`).
 - Script Hook V es propiedad de Alexander Blade; ReShade, de crosire; Fabric, del equipo de FabricMC. Ninguno se redistribuye aquí.
