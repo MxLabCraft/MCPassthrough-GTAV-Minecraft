@@ -4,7 +4,7 @@
 
 Un puente en tiempo real que ejecuta **GTA V Legacy** y **Minecraft Java (Fabric 26.3)** al mismo tiempo y mezcla ambos mundos: lo que ocurre en uno afecta al otro. Los policías, las balas, el fuego y las explosiones de GTA V dañan a tu personaje de Minecraft, y los mobs, bloques y proyectiles de Minecraft interactúan dentro de GTA V.
 
-Este proyecto está basado en [Universal Modder](https://github.com/rehan-remade/universal-modder) de rehan-remade (licencia MIT), con múltiples correcciones y funciones nuevas desarrolladas por [OmarMxcn](https://github.com/OmarMxcn). Ver [Créditos y licencias](#créditos-y-licencias).
+Este proyecto está basado en [Universal Modder](https://github.com/rehan-remade/universal-modder) de rehan-remade (licencia MIT), con múltiples correcciones y funciones nuevas desarrolladas por [MxLabCraft](https://github.com/MxLabCraft). Ver [Créditos y licencias](#créditos-y-licencias).
 
 > ⚠️ **Solo para modo historia / un jugador.** No lo uses en GTA Online ni en servidores de Minecraft. Es un proyecto no oficial y no está afiliado a Rockstar Games, Take-Two, Mojang ni Microsoft.
 
@@ -13,7 +13,7 @@ Este proyecto está basado en [Universal Modder](https://github.com/rehan-remade
 ## Estado del proyecto
 
 - ✅ **Teclado y ratón:** probado y funcional.
-- ⚠️ **Mando (Xbox, y PlayStation traducido por Steam):** implementado con lectura nativa XInput, pero **aún sin verificar con un mando físico**. Si lo pruebas, cuéntame cómo funciona en la pestaña [Issues](https://github.com/OmarMxcn/MCPassthrough-GTAV-Minecraft/issues).
+- ⚠️ **Mando (Xbox, y PlayStation traducido por Steam):** implementado con lectura nativa XInput, pero **aún sin verificar con un mando físico**. Si lo pruebas, cuéntame cómo funciona en la pestaña [Issues](https://github.com/MxLabCraft/MCPassthrough-GTAV-Minecraft/issues).
 - 🧪 **En planeación (Fase 7):** entorno destructible por vóxeles y materiales para abrir huecos en estructuras de GTA V. Todavía no se sabe si es técnicamente posible.
 
 ---
@@ -84,7 +84,7 @@ No necesitas instalar Python ni otras librerías para usar el configurador: ya v
 
 1. Instala **GTA V Legacy**, **Script Hook V + ASI Loader** y **ReShade** (con soporte para Add-ons) en la carpeta raíz de GTA V.
 2. Instala **Minecraft Java 26.3** con Fabric Loader y Fabric API.
-3. Descarga el paquete de la última versión desde la sección [Releases](https://github.com/OmarMxcn/MCPassthrough-GTAV-Minecraft/releases).
+3. Descarga el paquete de la última versión desde la sección [Releases](https://github.com/MxLabCraft/MCPassthrough-GTAV-Minecraft/releases).
 4. Copia `MCPassthrough.asi`, `MCPassthrough.ini` y `ConfiguradorMCPassthrough.exe` a la carpeta raíz de GTA V Legacy.
 5. Copia el shader `MCPassthrough.fx` a la carpeta `reshade-shaders\Shaders\` dentro de GTA V Legacy.
 6. Copia el archivo `.jar` (`passthrough-0.1.0.jar`) a la carpeta `mods` de tu instancia de Minecraft.
@@ -129,7 +129,7 @@ Con el botón modificador de mando pulsado (RB por defecto), GTA V y Minecraft b
 
 ## Reportar errores o sugerencias
 
-Abre un [Issue](https://github.com/OmarMxcn/MCPassthrough-GTAV-Minecraft/issues) e incluye:
+Abre un [Issue](https://github.com/MxLabCraft/MCPassthrough-GTAV-Minecraft/issues) e incluye:
 
 - Versión de GTA V, Script Hook V, ReShade, Minecraft y Fabric.
 - Qué estabas haciendo y qué pasó.
@@ -141,5 +141,5 @@ Abre un [Issue](https://github.com/OmarMxcn/MCPassthrough-GTAV-Minecraft/issues)
 ## Créditos y licencias
 
 - Basado en el ejemplo **minecraft-gta5-passthrough** de **[Universal Modder](https://github.com/rehan-remade/universal-modder)** de rehan-remade, bajo licencia MIT.
-- Modificaciones de las Fases 1–6 y configurador visual por **OmarMxcn**, bajo licencia MIT (ver `LICENSE`).
+- Modificaciones de las Fases 1–6 y configurador visual por **MxLabCraft**, bajo licencia MIT (ver `LICENSE`).
 - Script Hook V es propiedad de Alexander Blade; ReShade, de crosire; Fabric, del equipo de FabricMC. Ninguno se redistribuye aquí.
